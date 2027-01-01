@@ -3,7 +3,7 @@
     "Author": "穷孩子",
     "Name": "MazeClear EO",
     "InternalName": "MazeClearEO",
-    "AssemblyVersion": "0.1.56.113",
+    "AssemblyVersion": "0.1.56.114",
     "Description": "正统优雷卡单人探索，仅支持黑魔法师和贤者。请先启用 vnavmesh。请禁用原版 MazeClear、其他 VBM、BossMod Reborn、自动循环插件及 I-Ching-GL。使用 /mz 打开浮窗，右键设置。重复刷层会重置本轮存档。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,13 +20,13 @@
     "CanUnloadAsync": true,
     "LoadPriority": -100,
     "Punchline": "仅适用于正统优雷卡。需先启用 vnavmesh，已内置 VBM。",
-    "Changelog": "优化正统优雷卡同房多拉、群攻站位、巡逻怪处理和大漩涡引怪。根据开门进度与剩余时间调整宝箱、宝藏与道具决策。改进斧龙和整备工的通行判断、首领开战和复制体使用，修复普通层重生后无法继续、视线攻击与猛扫回避等问题。",
+    "Changelog": "新增独立诊断日志、导航异常记录和一键导出。修复第99层导航暂未就绪导致过桥永久暂停的问题。浮窗显示实际版本号。优化第40层旋风冲后躲避旋风时的移动方向。",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/ssssszx/MazeClearEO",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.113/MazeClearEO-0.1.56.113.zip",
-    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.113/MazeClearEO-0.1.56.113.zip",
-    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.113/MazeClearEO-0.1.56.113.zip"
+    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip",
+    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip",
+    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip"
   }
 ]
