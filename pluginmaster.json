@@ -20,13 +20,13 @@
     "CanUnloadAsync": true,
     "LoadPriority": -100,
     "Punchline": "仅适用于正统优雷卡。需先启用 vnavmesh，已内置 VBM。",
-    "Changelog": "新增独立诊断日志、导航异常记录和一键导出。修复第99层导航暂未就绪导致过桥永久暂停的问题。浮窗显示实际版本号。优化第40层旋风冲后躲避旋风时的移动方向。",
+    "Changelog": "新增独立诊断日志、导航异常记录和一键导出。修复第99层导航暂未就绪导致过桥永久暂停的问题。浮窗显示实际版本号。优化第40层旋风冲后躲避旋风时的移动方向，并修复读条即将结束时可能短暂停步的问题。旋风冲结算后1秒内暂停自动读条。",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/ssssszx/MazeClearEO",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip",
-    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip",
-    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114/MazeClearEO-0.1.56.114.zip"
+    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114-recast/MazeClearEO-0.1.56.114.zip",
+    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114-recast/MazeClearEO-0.1.56.114.zip",
+    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.114-recast/MazeClearEO-0.1.56.114.zip"
   }
 ]
