@@ -20,13 +20,13 @@
     "CanUnloadAsync": true,
     "LoadPriority": -100,
     "Punchline": "仅适用于正统优雷卡。需先启用 vnavmesh，已内置 VBM。",
-    "Changelog": "修复正统优雷卡 93–98 层因守箱怪物被遮挡而反复折返的问题。新增按角色开启的断线自动重连，默认关闭。在设置中勾选“断线自动重连（当前角色）”。仅对自动探索中的 90001、90002 生效，恢复前核对角色、服务器、职业、楼层与运行计划。",
+    "Changelog": "更新圆形迷宫浮窗，悬停查看版本、计划与状态，右键可设置重复刷层。已安装旧版 115 的用户请刷新仓库后重新安装。修复正统优雷卡 93–98 层因守箱怪物被遮挡而反复折返的问题。新增按角色开启的断线自动重连，默认关闭。在设置中勾选“断线自动重连（当前角色）”。仅对自动探索中的 90001、90002 生效，恢复前核对角色、服务器、职业、楼层与运行计划。",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/ssssszx/MazeClearEO",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115/MazeClearEO-0.1.56.115.zip",
-    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115/MazeClearEO-0.1.56.115.zip",
-    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115/MazeClearEO-0.1.56.115.zip"
+    "DownloadLinkInstall": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115-floating/MazeClearEO-0.1.56.115.zip",
+    "DownloadLinkUpdate": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115-floating/MazeClearEO-0.1.56.115.zip",
+    "DownloadLinkTesting": "https://github.com/ssssszx/MazeClearEO/releases/download/v0.1.56.115-floating/MazeClearEO-0.1.56.115.zip"
   }
 ]
